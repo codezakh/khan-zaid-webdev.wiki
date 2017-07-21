@@ -23,9 +23,19 @@ The text on most memes is very easy to read using OCR (optical character recogni
   * Upload a meme.
   * Search for memes and add them to a list.
   * Add a MemeCategory to a meme to tag it. Example: tag a kermit meme as "Kermit".
-* Person **Baz**
+* **Person Baz**
   * Search all public meme lists.
   * Browse memes by category.
   * Favorite another users memes or lists.
 
+# Two relations with other users
+There will only be one role besides admin, which will be an ordinary user.
+* A User can favorite another User's MemeLists. 
+* A User can message another User, or be blocked by a User.
+* Two users can share edit privileges on a MemeList.
+
+# Two User x Domain Object relations
+* MemeLists can belong to 1 Users.
+* Memes can belong to 1 User.
+* 
  
